@@ -1,0 +1,8 @@
+{
+  "name": "suggest-bot",
+  "version": "1.2.0",
+  "description": "Discord suggestions bot with vote buttons, auto-suggestion room, custom emojis and cooldown",
+  "main": "index.js",
+  "scripts": { "start": "node index.js" },
+  "dependencies": { "discord.js": "^14.16.3" }
+}
