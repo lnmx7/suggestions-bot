@@ -5,6 +5,7 @@
 [🌐 Live page / صفحة المشروع](https://ahmadds.qzz.io/w/suggestions-bot) · [⬇️ Download / تحميل](https://ahmadds.qzz.io/files/suggest_bot.zip)
 
 **Version:** 1.2.0  
+**Language:** JavaScript  
 `Discord` `Bot` `JavaScript` `Node.js` `Suggestions` `Slash Commands` `Buttons` `discord.js` `Dark Studio` `Auto Suggestions` `Custom Emojis` `Cooldown`
 
 ## 🚀 Setup
