@@ -2,7 +2,7 @@
 
 > A Discord suggestions bot: members send an idea with /suggest or just type it in the suggestions room and it's turned into an embed with live vote buttons automatically. Use /suggest-setup to pick the room, custom emojis for the approve/deny buttons and the cooldown between suggestions; staff can approve, deny or mark a suggestion as under review with /suggestion and a reason, which recolors the message.
 
-[🌐 Live page / صفحة المشروع](https://ahmadds.qzz.io/w/suggestions-bot) · [⬇️ Download / تحميل](https://ahmadds.qzz.io/files/suggest_bot.zip)
+[🌐 Live page / صفحة المشروع](https://lnmxapp.com/w/suggestions-bot) · [⬇️ Download / تحميل](https://lnmxapp.com/files/suggest_bot.zip)
 
 **Version:** 1.2.0  
 **Language:** JavaScript  
@@ -44,6 +44,6 @@ node index.js
 بوت ديسكورد للاقتراحات: الأعضاء يرسلون فكرتهم بأمر /suggest أو يكتبونها مباشرة في روم الاقتراحات فتتحول تلقائياً لامبيد مع زري تصويت بعداد حي. تحدد من أمر /suggest-setup الروم والإيموجي المخصص لزر الموافقة والرفض والكولداون بين الاقتراحات، وتقدر الإدارة تقبل أو ترفض الاقتراح بأمر /suggestion مع سبب فيتغيّر لون الرسالة.
 
 ---
-Made with ❤️ — more projects at https://ahmadds.qzz.io
+Made with ❤️ — more projects at https://lnmxapp.com
 
 📦 [All versions / كل الإصدارات](https://github.com/lnmx7/suggestions-bot/releases)
